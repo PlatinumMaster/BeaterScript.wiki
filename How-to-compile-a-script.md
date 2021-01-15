@@ -6,7 +6,10 @@
 
 # Procedure
 
-1. In the command prompt window which shows up, type in the following to compile your script (dependent on your operating system):
+
+1. Open a command prompt/terminal in the BeaterScript directory. On Windows, you can just browse to the directory with Windows Explorer, press Shift + Right Click inside of the folder, then click `Open command prompt here`, or `Open Powershell window here`. On Linux, open your terminal, then `cd` to the BeaterScript directory.
+
+2. In the command prompt window which shows up, type in the following to compile your script (dependent on your operating system):
 
 #### If you are on Windows:
 > .\BeaterScript -m \<input> \<output>
@@ -21,17 +24,15 @@ To clarify:
 * `output` is the path where you want this script file to be written.
 
 #### If you are using Tinke:
-2. Load your ROM in Tinke, then locate the script NARC of the game you are hacking. *For example: Black and White's script NARC is at `a/0/5/7`, and Black 2 and White 2's script NARC is at `a/0/5/6`.*
-3. Unpack the NARC.
-4. Find the script which you'd like to change, then click "Change file" and replace it with your custom script. ***Make sure you hit "Pack" on the NARC folder when you are done.***
-5. Save the ROM, then test in-game.
+3. Load your ROM in Tinke, then locate the script NARC of the game you are hacking. *For example: Black and White's script NARC is at `a/0/5/7`, and Black 2 and White 2's script NARC is at `a/0/5/6`.*
+4. Unpack the NARC.
+5. Find the script which you'd like to change, then click "Change file" and replace it with your custom script. ***Make sure you hit "Pack" on the NARC folder when you are done.***
 
 #### If you are not using Tinke:
-1. With your ROM tool,  the script NARC of the game you are hacking. *For example: Black and White's script NARC is at `a/0/5/7`, and Black 2 and White 2's script NARC is at `a/0/5/6`.*
-2. Extract the contents of the NARC with the NARC tool you chose to use.
-3. Find and replace the script which you'd like to change.
-4. Recompile the NARC.
-5. Using your ROM tool, replace the NARC, then save your changes and test in-game.
----
+3. With your ROM tool,  the script NARC of the game you are hacking. *For example: Black and White's script NARC is at `a/0/5/7`, and Black 2 and White 2's script NARC is at `a/0/5/6`.*
+4. Extract the contents of the NARC with the NARC tool you chose to use.
+5. Find and replace the script which you'd like to change.
+6. Recompile the NARC.
+7. Using your ROM tool, replace the NARC with your modified one, then save your changes and test in-game.
 
-4. Open a command prompt/terminal in the BeaterScript directory. On Windows, you can just browse to the directory with Windows Explorer, press Shift + Right Click inside of the folder, then click `Open command prompt here`, or `Open Powershell window here`. On Linux, open your terminal, then `cd` to the BeaterScript directory.
+* Save the ROM, then test in-game.
