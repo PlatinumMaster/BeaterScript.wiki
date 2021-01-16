@@ -15,7 +15,7 @@
 > .\BeaterScript -m \<input> \<output>
 
 #### If you are on Linux:
-> ./BeaterScript -d \<input> \<output>
+> ./BeaterScript -m \<input> \<output>
 
 #### If you are on Mac, let me know. I believe it is the same as Linux.
 
