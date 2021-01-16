@@ -1,0 +1,2 @@
+# How to contribute
+If you want to make an edit to the codebase of the tool or add support for a game/command, just fork this repo and send a pull request with your changes. Your changes will be subject to review, and if the review process goes well, your changes will be a part of the program.
