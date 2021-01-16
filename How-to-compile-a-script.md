@@ -6,7 +6,6 @@
 
 # Procedure
 
-
 1. Open a command prompt/terminal in the BeaterScript directory. On Windows, you can just browse to the directory with Windows Explorer, press Shift + Right Click inside of the folder, then click `Open command prompt here`, or `Open Powershell window here`. On Linux, open your terminal, then `cd` to the BeaterScript directory.
 
 2. In the command prompt window which shows up, type in the following to compile your script (dependent on your operating system):
@@ -36,3 +35,7 @@ To clarify:
 7. Using your ROM tool, replace the NARC with your modified one, then save your changes and test in-game.
 
 * Save the ROM, then test in-game.
+
+# Troubleshooting/FAQ:
+* Why do I get? `<filename>:<line_num>: Error: bad instruction <some instruction name here>`
+    * You either put in the wrong command, do not have the <game>.s in the same directory as the script, or the command does not exist in the <game>.s.
